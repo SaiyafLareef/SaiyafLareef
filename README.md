@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Saiyaf 👋
 
-<!--
-**SaiyafLareef/SaiyafLareef** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | AI Enthusiast | Full-Stack Developer**
 
-Here are some ideas to get you started:
+I'm a technology-agnostic software engineer interested in building practical software and exploring **AI, backend systems, and modern web development**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Portfolio
+
+[**saiyaf.netlify.app**](https://saiyaf.netlify.app/)
+
+### 🛠️ Skills & Technologies
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,php,cpp" />
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,nuxt,react,tailwind" />
+</p>
+
+**Backend & Database**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,nodejs,express,postgres" />
+</p>
+
+**AI & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,docker,git,github,linux" />
+</p>
+
+**AI:** LLMs · RAG · Agentic AI · LlamaIndex
+
+### 📫 Connect
+
+[GitHub](https://github.com/SaiyafLareef) · [LinkedIn](https://www.linkedin.com/in/saiyaflareef) · [Portfolio](https://saiyaf.netlify.app/)
